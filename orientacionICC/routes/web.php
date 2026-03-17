@@ -1,5 +1,4 @@
 <?php
-// routes/web.php
 
 use App\Http\Controllers\EncuestaController;
 use Illuminate\Support\Facades\Route;
